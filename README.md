@@ -27,6 +27,16 @@ https://github.com/ArRaYoake/zaosu
 
 MV 画面由 AI 生成；世界观、角色、名词、脚本、分镜、剪辑编排为本人原创。
 
+## 关于工程文件
+
+MV 的完整工程（视频素材、AI 工作流、剪辑工程）体积过大，且可能含第三方素材，
+不放在仓库里，改为以压缩包形式归档在 Release：
+[工程归档 v1.0](https://github.com/ArRaYoake/zaosu/releases/tag/v1.0)
+
+压缩包内有源脚本、分镜与字幕文本，**不含字体与音效素材**（第三方版权，不予分发）。
+
+这是刻意的：**方法与文本公开，可复现的素材留在手里。**
+
 ## 联系
 
 B 站：[Yoake梦游中](https://space.bilibili.com/12921561)（UID 12921561）
