@@ -1,0 +1,33 @@
+# 《造宿》Zaosu · 原创世界观
+
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+我原创的世界观设定。基于它制作的 AI 生成 MV 在 B 站：[《造宿》MV（BV1aEUczfEJq）](https://www.bilibili.com/video/BV1aEUczfEJq/)
+
+## 授权
+
+**CC BY-NC-SA 4.0** —— 署名 · 非商业 · 相同方式共享
+
+- 可以看、转载、翻译、二次创作
+- 必须注明作者和本仓库链接
+- 你改编的作品也要用同样协议开放
+- **不可以用于任何形式的商业用途**（广告、付费内容、商业改编、周边售卖等）
+
+商用授权请 B 站私信联系：[@Yoake梦游中](https://space.bilibili.com/12921561)
+
+## 署名格式
+
+```
+世界观《造宿》Zaosu by Yoake梦游中（ArRaYoake）
+https://github.com/ArRaYoake/zaosu
+许可：CC BY-NC-SA 4.0
+```
+
+## 关于 AI
+
+MV 画面由 AI 生成；世界观、角色、名词、脚本、分镜、剪辑编排为本人原创。
+
+## 联系
+
+B 站：[Yoake梦游中](https://space.bilibili.com/12921561)（UID 12921561）
+GitHub：[@ArRaYoake](https://github.com/ArRaYoake)
